@@ -1,6 +1,7 @@
 #include <stdio.h>
 
 int main(void) {
-    printf("Starter program: edit src/main.c to begin the Book Tracker.\n");
+    printf("BookTracker.\nThis project will accept books and status, will keep a simple track of "
+           "new books.\n");
     return 0;
 }
